@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sora:wght@100..800&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    font-family: "Poppins", sans-serif;
+}
+
+.navbar-container{
+    max-width: 1280px;
+    margin: 0 auto;
+    /* background-color: green; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 72px;
+
+}
+
+.logo{
+    display: flex;
+    /* background-color: red; */
+    align-items: center;
+    max-width: 76px;
+}
+
+.navbar-container ul{
+    display: flex;
+    list-style: none;
+    gap: 24px;
+    
+}
+
+.navbar-container ul li a{
+    text-decoration: none;
+    color: #2E2E2E;
+    text-transform: uppercase;
+    
+}
+
+.nav-btn button{
+    all: unset;
+    padding: 6px 16px;
+    background-color: #D01C28;
+    cursor: pointer;
+}
+
+/* Hero Section */
+
+.hero-container{
+    display: flex;
+    /* align-items: center; */
+    height: calc(100vh - 72px);
+    max-width: 1125px;
+    margin: 0 auto;
+    /* background: red; */
+}
+
+.left-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+}
+
+.left-content h1{
+    width: 595px;
+    font-size: 108px;
+    line-height: 102px;
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.left-content p{
+    width: 404px;
+}
+
+.left-btns{
+    display: flex;
+    gap: 15px;
+}
+
+.left-btns button{
+    all: unset;
+    padding: 6px 16px;
+    background-color: #D01C28;
+    cursor: pointer;
+}
+
+#category-btn{
+    all: unset;
+    padding: 6px 16px;
+    background-color: white;
+    cursor: pointer;
+    border: 1px solid black;
+}
+
+/* Hover Effect */
+.left-btns button:hover{
+    all: unset;
+    padding: 6px 16px;
+    background-color: white;
+    cursor: pointer;
+    border: 1px solid black;
+    transition: all ease 0.2s;
+}
+
+
+
+
+.brading p{
+    font-size: 16px;
+    font-weight: 400;
+
+}
+
+.brand-img{
+    display: flex;
+    align-items: center;
+}
+
+.brand-img img{
+    width: 32px;
+}
+
+.right-image{
+    /* background: green; */
+    display: flex;
+    align-items: center;
+}
+
+.right-image img{
+    width: 530px;
+}
